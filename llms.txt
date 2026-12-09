@@ -1,0 +1,18 @@
+# Defilade-CN-Multiplayer
+
+> Steam《Defilade Demo》简体中文全面汉化修复与免 Steam 双人联机开源方案（含主机 Tailscale 直连与云服务器 UDP 中转双方案）。
+
+## Docs & Guides
+- [AGENTS.md](AGENTS.md): AI Agent 专用结构化执行手册（含决策树、PowerShell/Bash 命令、日志核验与排错指令）。**如果你是 AI Agent，请优先完整阅读此文件。**
+- [README.md](README.md): 面向人类玩家的中文安装与联机总指南。
+
+## Key Scripts
+- [installer/setup.ps1](installer/setup.ps1): Windows 一键安装/还原脚本（支持 `-Action Install|Uninstall` 与 `-GameDir` 参数）。
+- [server/setup-udp-relay.sh](server/setup-udp-relay.sh): Linux 云服务器一键配置内核态 `iptables` UDP 24650 中转脚本（客机免组网）。
+- [server/remove-udp-relay.sh](server/remove-udp-relay.sh): Linux 云服务器一键无痕清理转发规则脚本。
+
+## Mods
+- [mods/defilade_zh_plus/main.gd](mods/defilade_zh_plus/main.gd): 游戏本体汉化增强与失效修复 Mod（四级实时补全引擎 + 漏翻采集器）。
+- [mods/defilade_multiplayer_sauelw/main.gd](mods/defilade_multiplayer_sauelw/main.gd): F7 中文联机面板（驱动游戏内置 ENet 会话，默认 UDP 24650）。
+- [mods/defilade_extra_maps/main.gd](mods/defilade_extra_maps/main.gd): F8 中文隐藏地图与沙盒解锁 Mod。
+- [mods/defilade_1v1_sauelw/main.gd](mods/defilade_1v1_sauelw/main.gd): 1v1 玩家对战扩展插件（中文版）。

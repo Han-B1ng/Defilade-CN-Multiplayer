@@ -1,0 +1,10 @@
+{
+  "id": "extra_maps",
+  "name": "额外隐藏地图与沙盒解锁",
+  "version": "1.1.0-zh",
+  "author": "sauelw（汉化修复）",
+  "description": "按 F8 打开额外地图面板，可游玩 Demo 隐藏的 4 张战场地图（沙漠、沙漠之河、首都、秋日战场）并解锁沙盒模式，支持双人合作联机。",
+  "priority": 210,
+  "depends": [],
+  "entry": "main.gd"
+}

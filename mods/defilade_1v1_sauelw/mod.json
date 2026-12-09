@@ -1,0 +1,12 @@
+{
+  "id": "one_v_one",
+  "name": "1v1 玩家对战插件",
+  "version": "0.2.1-zh",
+  "author": "sauelw（汉化）",
+  "description": "联机面板的 1v1 对战扩展。在 F7 面板中不勾选时为默认【双人合作打 AI】，勾选后切换为双方各执一阵营的 1v1 对决。",
+  "priority": 121,
+  "depends": [
+    "multiplayer"
+  ],
+  "entry": "main.gd"
+}

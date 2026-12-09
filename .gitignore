@@ -1,0 +1,6 @@
+*.log
+untranslated.log
+defiladese_config.json
+dumps/
+.DS_Store
+Thumbs.db

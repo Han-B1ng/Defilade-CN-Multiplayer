@@ -1,0 +1,10 @@
+{
+  "id": "multiplayer",
+  "name": "联机面板（直连 / 局域网 / 合作打AI）",
+  "version": "1.2.1-zh",
+  "author": "sauelw（汉化增强）",
+  "description": "免 Steam 联机面板（按 F7 打开），直接驱动游戏内置 ENet 联机引擎，支持双人合作打 AI、阿里云直连、局域网与 Tailscale。",
+  "priority": 120,
+  "depends": [],
+  "entry": "main.gd"
+}

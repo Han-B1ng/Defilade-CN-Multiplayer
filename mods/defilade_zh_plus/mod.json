@@ -1,0 +1,10 @@
+{
+  "id": "defilade_zh_plus",
+  "name": "全面汉化增强与失效修复（含漏翻修复）",
+  "version": "1.0.0",
+  "author": "Custom zh-CN+",
+  "description": "修复原汉化包大量翻译失效、大小写不匹配与动态文本漏翻问题，精校 RTS 军事术语，并在无需修改游戏 .pck 的情况下提供全量中文字库。",
+  "priority": 50,
+  "depends": [],
+  "entry": "main.gd"
+}
